@@ -17,7 +17,7 @@ Reading medical research papers can be daunting due to the density of technical 
 
 ## Tech Stack
 
-* **Language:** Python 3.10+
+* **Language:** Python 3.12
 * **Frontend:** Streamlit
 * **ML Frameworks:** PyTorch, Hugging Face Transformers
 * **NLP Tools:** spaCy
@@ -41,4 +41,5 @@ For generating definitions, I fine-tuned the Qwen 2.5-1.5-Instruct model. This s
 3.  **Fine-Tuning:** Trained using PyTorch and the Transformers library (optimized for non-Silicon/CUDA constraints on the host machine).
 
 ---
+
 
