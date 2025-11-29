@@ -1,0 +1,8 @@
+{
+  "total_examples": 1374,
+  "train_examples": 1236,
+  "val_examples": 138,
+  "generation_time_minutes": 232.9391032497088,
+  "model_used": "Qwen/Qwen2.5-7B-Instruct (Transformers CPU)",
+  "unique_terms": 351
+}

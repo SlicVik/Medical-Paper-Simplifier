@@ -1,0 +1,10 @@
+{
+  "total_examples": 1374,
+  "train_examples": 1236,
+  "val_examples": 138,
+  "papers_processed": 48,
+  "papers_with_terms": 48,
+  "unique_terms": 351,
+  "total_terms_found": 2131,
+  "outputs_generated": false
+}

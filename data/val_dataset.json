@@ -1,0 +1,1106 @@
+[
+  {
+    "instruction": "Explain the medical term 'post-subarachnoid hemorrhage vasospasm' in simple language for a high school student. Keep it brief (2-3 sentences), use everyday language, avoid medical jargon, and be accurate but accessible.",
+    "input": "post-subarachnoid hemorrhage vasospasm",
+    "output": "Post-subarachnoid hemorrhage vasospasm is when blood that has leaked into the space around your brain causes tiny muscles to tighten up. This tightening can make it hard for the blood to flow properly, which could lead to problems like headaches or weakness on one side of your body. It's important because if not treated right away, this can cause serious issues with how well your brain functions.",
+    "level": 2,
+    "source_paper": "12638147",
+    "term_type": "DISEASE"
+  },
+  {
+    "instruction": "Explain the medical term 'tumor' in simple language for a general audience with no medical background. Keep it brief (2-3 sentences), use everyday language, avoid medical jargon, and be accurate but accessible.",
+    "input": "tumor",
+    "output": "A tumor is like an abnormal growth that forms inside or outside your body. It's caused when cells start to grow out of control, unlike normal healthy tissue which grows at a set pace. Some tumors are benign (not cancer) and some can become cancerous if left unchecked by the immune system or treated improperly. Understanding what kind of tumor you have and whether it's dangerous depends on its type and location within the body.",
+    "level": 3,
+    "source_paper": "12638127",
+    "term_type": "DISEASE"
+  },
+  {
+    "instruction": "Explain the medical term 'inflammation' in simple language for a general audience with no medical background. Keep it brief (2-3 sentences), use everyday language, avoid medical jargon, and be accurate but accessible.",
+    "input": "inflammation",
+    "output": "Inflammation is when your body gets red, hot, and swollen as part of its natural defense system to fight infections or injuries. It's like your body saying \"Watch out! Something might hurt us!\" by making those areas feel extra uncomfortable so you can take action to heal them.",
+    "level": 3,
+    "source_paper": "12638049",
+    "term_type": "DISEASE"
+  },
+  {
+    "instruction": "Explain the medical term 'vascular damage' in simple language for a general audience with no medical background. Keep it brief (2-3 sentences), use everyday language, avoid medical jargon, and be accurate but accessible.",
+    "input": "vascular damage",
+    "output": "Vascular damage refers to any injury or harm done to blood vessels within your body. It can happen when something damages the walls of these tubes that carry blood throughout your body. This could be from injuries like cuts or burns, infections, or even certain diseases that affect how they work. When we talk about vascular damage, we're discussing problems that make it harder for blood to flow normally through these channels, which can lead to various health issues if left untreated.",
+    "level": 3,
+    "source_paper": "12638133",
+    "term_type": "DISEASE"
+  },
+  {
+    "instruction": "Explain the medical term 'summaryobesity' in simple language for a general audience with no medical background. Keep it brief (2-3 sentences), use everyday language, avoid medical jargon, and be accurate but accessible.",
+    "input": "summaryobesity",
+    "output": "Summary obesity is when someone has a very low number of calories being burned compared to what they eat, leading to excess fat storage. It's like having too many cookies than your body can burn off, causing weight gain quickly.",
+    "level": 3,
+    "source_paper": "12637249",
+    "term_type": "DISEASE"
+  },
+  {
+    "instruction": "Explain the medical term 'hypertension' in simple language for a college-educated adult. Keep it brief (2-3 sentences), use everyday language, avoid medical jargon, and be accurate but accessible.",
+    "input": "hypertension",
+    "output": "Hypertension is when your blood pressure, which measures how hard your heart has to work to pump blood through your body, stays higher than normal over time. This can lead to health problems like heart disease or stroke if left uncontrolled. It's often called \"the silent killer\" because you might not feel any symptoms until serious damage occurs.",
+    "level": 1,
+    "source_paper": "12637106",
+    "term_type": "DISEASE"
+  },
+  {
+    "instruction": "Explain the medical term 'ulceration' in simple language for a high school student. Keep it brief (2-3 sentences), use everyday language, avoid medical jargon, and be accurate but accessible.",
+    "input": "ulceration",
+    "output": "Ulceration is when an area of skin or tissue becomes open and raw due to injury or disease. It's like if you cut your finger really deep while trying to peel a banana; that would cause an ulcer because the skin is damaged and starts bleeding underneath. Ulcers can happen anywhere on the body where there might have been a minor injury before, such as after getting a cut from a nail or accidentally biting the inside of your cheek.",
+    "level": 2,
+    "source_paper": "12638049",
+    "term_type": "DISEASE"
+  },
+  {
+    "instruction": "Explain the medical term 'cardiovascular disease' in simple language for a college-educated adult. Keep it brief (2-3 sentences), use everyday language, avoid medical jargon, and be accurate but accessible.",
+    "input": "cardiovascular disease",
+    "output": "Cardiovascular disease refers to conditions that affect your heart and blood vessels. It includes issues like high blood pressure, coronary artery disease where arteries supplying the heart become clogged with plaque, and stroke caused by blocked or burst blood vessels in the brain. These diseases can lead to serious health problems if not managed properly.",
+    "level": 1,
+    "source_paper": "12638184",
+    "term_type": "DISEASE"
+  },
+  {
+    "instruction": "Explain the medical term 'gait automaticity' in simple language for a high school student. Keep it brief (2-3 sentences), use everyday language, avoid medical jargon, and be accurate but accessible.",
+    "input": "gait automaticity",
+    "output": "Gait automaticity is like your body's natural way of walking without thinking about each step. It's kind of like how you know to lift one foot off the ground when you're walking - it happens automatically so you can focus on other things. It's controlled by something called basal ganglia in your brain, which helps coordinate your movements smoothly.",
+    "level": 2,
+    "source_paper": "12637899",
+    "term_type": "DISEASE"
+  },
+  {
+    "instruction": "Explain the medical term 'hypoxemia' in simple language for a college-educated adult. Keep it brief (2-3 sentences), use everyday language, avoid medical jargon, and be accurate but accessible.",
+    "input": "hypoxemia",
+    "output": "Hypoxemia is when there's not enough oxygen in your blood to get to all parts of your body. It happens when something stops the lungs from getting air rich in oxygen into the bloodstream properly. Think of it like having less oxygen-rich air than usual in a room - that would make breathing more difficult for you.",
+    "level": 1,
+    "source_paper": "12637261",
+    "term_type": "DISEASE"
+  },
+  {
+    "instruction": "Explain the medical term 'automaticity' in simple language for a general audience with no medical background. Keep it brief (2-3 sentences), use everyday language, avoid medical jargon, and be accurate but accessible.",
+    "input": "automaticity",
+    "output": "Automaticity is like when your heart knows to beat on its own without you needing to think about it consciously. It's how your body has an internal rhythm that regulates many functions, like breathing and digestion, which occur automatically even if you're not paying attention or thinking about them directly.",
+    "level": 3,
+    "source_paper": "12637899",
+    "term_type": "DISEASE"
+  },
+  {
+    "instruction": "Explain the medical term 'death' in simple language for a college-educated adult. Keep it brief (2-3 sentences), use everyday language, avoid medical jargon, and be accurate but accessible.",
+    "input": "death",
+    "output": "\"Death is when all bodily functions stop working because the body can't produce enough energy or get rid of waste anymore.\"",
+    "level": 1,
+    "source_paper": "12638157",
+    "term_type": "DISEASE"
+  },
+  {
+    "instruction": "Explain the medical term 'death' in simple language for a high school student. Keep it brief (2-3 sentences), use everyday language, avoid medical jargon, and be accurate but accessible.",
+    "input": "death",
+    "output": "Death is when all the parts of your body stop working properly, like when you're not feeling well or getting older. It's a very serious situation where life can't continue anymore because there's no energy left to keep everything going inside you.",
+    "level": 2,
+    "source_paper": "12638133",
+    "term_type": "DISEASE"
+  },
+  {
+    "instruction": "Explain the medical term 'calcium' in simple language for a general audience with no medical background. Keep it brief (2-3 sentences), use everyday language, avoid medical jargon, and be accurate but accessible.",
+    "input": "calcium",
+    "output": "Calcium is a mineral that helps make your bones strong like bricks. It's also important for muscles to work properly and keeps nerves working well too. When we talk about calcium levels, doctors check if you have enough of this mineral in your body to keep everything running smoothly.",
+    "level": 3,
+    "source_paper": "12638147",
+    "term_type": "CHEMICAL"
+  },
+  {
+    "instruction": "Explain the medical term 'respiratory complications' in simple language for a college-educated adult. Keep it brief (2-3 sentences), use everyday language, avoid medical jargon, and be accurate but accessible.",
+    "input": "respiratory complications",
+    "output": "Respiratory complications refer to any issues that affect how well your body's air passages work. They can include problems like infections, swelling inside the lungs, or difficulty breathing. These conditions can make it hard for you to get enough oxygen into your blood or get rid of carbon dioxide from your body properly. If left untreated, they can lead to more serious health problems.",
+    "level": 1,
+    "source_paper": "12638124",
+    "term_type": "DISEASE"
+  },
+  {
+    "instruction": "Explain the medical term 'hemorrhagic-pontine infarction' in simple language for a high school student. Keep it brief (2-3 sentences), use everyday language, avoid medical jargon, and be accurate but accessible.",
+    "input": "hemorrhagic-pontine infarction",
+    "output": "Hemorrhagic-pontine infarction is when blood collects around or inside the brain's base, blocking blood flow to parts of the brain that control vital functions like breathing and talking. This can happen if an artery becomes blocked by a clot or plaque buildup, causing damage to nearby brain tissue. It's a serious condition that requires immediate medical attention.",
+    "level": 2,
+    "source_paper": "12638149",
+    "term_type": "CHEMICAL"
+  },
+  {
+    "instruction": "Explain the medical term 'stroke.2 methods2.1' in simple language for a college-educated adult. Keep it brief (2-3 sentences), use everyday language, avoid medical jargon, and be accurate but accessible.",
+    "input": "stroke.2 methods2.1",
+    "output": "A stroke is like when your brain gets cut off from getting enough blood. It's like if you couldn't get any fresh water to drink or food to eat because of a dam blocking the river. The part that controls movement stops working properly, and sometimes people can lose the ability to speak or understand speech. This happens very suddenly and needs quick help so they don't become worse.",
+    "level": 1,
+    "source_paper": "12637936",
+    "term_type": "DISEASE"
+  },
+  {
+    "instruction": "Explain the medical term 'introductioninflammatory bowel disease' in simple language for a high school student. Keep it brief (2-3 sentences), use everyday language, avoid medical jargon, and be accurate but accessible.",
+    "input": "introductioninflammatory bowel disease",
+    "output": "Intestinal inflammation is when your gut becomes red and swollen inside, which can make you feel sick. This happens because your immune system, which usually fights off bad guys like germs, mistakenly attacks parts of your digestive tract instead. It's kind of like if your body started to fight itself rather than just fighting infections that normally live there.",
+    "level": 2,
+    "source_paper": "12638052",
+    "term_type": "DISEASE"
+  },
+  {
+    "instruction": "Explain the medical term 'supraphysiological stiffness' in simple language for a college-educated adult. Keep it brief (2-3 sentences), use everyday language, avoid medical jargon, and be accurate but accessible.",
+    "input": "supraphysiological stiffness",
+    "output": "Supraphysiological stiffness refers to an increased resistance or firmness of muscles or tissues that is greater than what would normally occur under normal conditions. This can happen due to factors like injury, overuse, aging, or certain medications, causing discomfort during movement without being overly stiff on its own. It's often related to muscle strain or poor posture, which can lead to pain when trying to move freely.",
+    "level": 1,
+    "source_paper": "12638165",
+    "term_type": "DISEASE"
+  },
+  {
+    "instruction": "Explain the medical term 'tgs' in simple language for a general audience with no medical background. Keep it brief (2-3 sentences), use everyday language, avoid medical jargon, and be accurate but accessible.",
+    "input": "tgs",
+    "output": "TGS stands for \"testosterone deficiency syndrome.\" It's when there isn't enough testosterone in your body. Testosterone is like the main hormone that helps make you grow up and have energy. When not enough of this happens, it can affect how well you function physically and emotionally. This might include feeling less energetic or having trouble sleeping. If you think you might need help with TGS, talking to a doctor is important so they can check if you need more testosterone treatment.",
+    "level": 3,
+    "source_paper": "12638151",
+    "term_type": "CHEMICAL"
+  },
+  {
+    "instruction": "Explain the medical term 'ischaemic strokes' in simple language for a college-educated adult. Keep it brief (2-3 sentences), use everyday language, avoid medical jargon, and be accurate but accessible.",
+    "input": "ischaemic strokes",
+    "output": "An ischaemic stroke happens when blood flow to part of your brain is blocked or reduced too much, cutting off oxygen supply. This can damage brain cells and lead to symptoms like weakness on one side, trouble speaking, or confusion. The most common cause is a clot that forms elsewhere and travels to block a blood vessel in the brain. Early treatment with medication or surgery can help minimize brain damage.",
+    "level": 1,
+    "source_paper": "12637866",
+    "term_type": "DISEASE"
+  },
+  {
+    "instruction": "Explain the medical term 'epilepsy' in simple language for a general audience with no medical background. Keep it brief (2-3 sentences), use everyday language, avoid medical jargon, and be accurate but accessible.",
+    "input": "epilepsy",
+    "output": "Epilepsy is when your brain has trouble sending messages to other parts of your body. Sometimes this can cause you to have seizures, which are sudden changes in how your body feels or acts that last only a short time. It's like if someone turned on a light switch in your head, making everything feel funny or acting strangely without anyone telling you to do so.",
+    "level": 3,
+    "source_paper": "12637856",
+    "term_type": "DISEASE"
+  },
+  {
+    "instruction": "Explain the medical term 'equivalent2,51867172other' in simple language for a general audience with no medical background. Keep it brief (2-3 sentences), use everyday language, avoid medical jargon, and be accurate but accessible.",
+    "input": "equivalent2,51867172other",
+    "output": "Equivalent 2,518,671,720 is an extremely large number used primarily in computer science and mathematics to represent infinity or uncountable quantities. Imagine if you had more than all the grains of sand on Earth, plus every piece of paper ever made combined - that's roughly what equivalent 2,518,671,720 represents! It helps describe situations where something exists without limit.",
+    "level": 3,
+    "source_paper": "12637995",
+    "term_type": "CHEMICAL"
+  },
+  {
+    "instruction": "Explain the medical term 'subarachnoid hemorrhage' in simple language for a general audience with no medical background. Keep it brief (2-3 sentences), use everyday language, avoid medical jargon, and be accurate but accessible.",
+    "input": "subarachnoid hemorrhage",
+    "output": "Subarachnoid hemorrhage is when a blood vessel inside your skull bursts, causing bleeding into the space between your brain and the covering of your brain. This can happen suddenly and cause severe headache, sometimes described as the worst pain ever felt. It's a serious condition that needs immediate medical attention to prevent damage to the brain.",
+    "level": 3,
+    "source_paper": "12638149",
+    "term_type": "DISEASE"
+  },
+  {
+    "instruction": "Explain the medical term 'overdose' in simple language for a college-educated adult. Keep it brief (2-3 sentences), use everyday language, avoid medical jargon, and be accurate but accessible.",
+    "input": "overdose",
+    "output": "An overdose occurs when someone takes more of a medicine or drug than they should, which can be harmful or even deadly if not treated promptly. It's like drinking too much water all at once instead of sipping from a cup. If you suspect an overdose, seek help immediately to prevent serious harm.",
+    "level": 1,
+    "source_paper": "12637166",
+    "term_type": "DISEASE"
+  },
+  {
+    "instruction": "Explain the medical term 'hcc' in simple language for a high school student. Keep it brief (2-3 sentences), use everyday language, avoid medical jargon, and be accurate but accessible.",
+    "input": "hcc",
+    "output": "HCC stands for Hepatocellular Carcinoma, which is another name for liver cancer that starts in liver cells. It's like when you have a spot on your skin that keeps growing bigger - sometimes these spots can turn into cancer if they're not treated. The liver is an important organ in our body that helps us digest food, clean blood, and remove waste products. When this organ gets sick or damaged, we might need special medicines to help heal it.",
+    "level": 2,
+    "source_paper": "12637353",
+    "term_type": "DISEASE"
+  },
+  {
+    "instruction": "Explain the medical term 'nstemi' in simple language for a college-educated adult. Keep it brief (2-3 sentences), use everyday language, avoid medical jargon, and be accurate but accessible.",
+    "input": "nstemi",
+    "output": "NSTEMI stands for Non-ST-elevation Myocardial Infarction. It's when part of your heart muscle isn't getting enough blood flow because something has blocked one of the arteries that carry oxygen-rich blood to the heart. This can happen if you have high cholesterol or other risk factors, and sometimes without any obvious symptoms at first. NSTEMI is important to treat quickly because the damage to the heart muscle might get worse over time if left untreated.",
+    "level": 1,
+    "source_paper": "12638167",
+    "term_type": "DISEASE"
+  },
+  {
+    "instruction": "Explain the medical term 'biliary stricture' in simple language for a general audience with no medical background. Keep it brief (2-3 sentences), use everyday language, avoid medical jargon, and be accurate but accessible.",
+    "input": "biliary stricture",
+    "output": "Biliary stricture is when there's a narrow part or blockage in the bile ducts that carry digestive fluids from the liver to the intestines. It can happen due to infection, injury, or scarring from conditions like gallstones or chronic inflammation. This narrowing can affect how well the body processes fats and vitamins, leading to issues such as pain and sometimes jaundice.",
+    "level": 3,
+    "source_paper": "12638179",
+    "term_type": "DISEASE"
+  },
+  {
+    "instruction": "Explain the medical term 'osteoporosis' in simple language for a college-educated adult. Keep it brief (2-3 sentences), use everyday language, avoid medical jargon, and be accurate but accessible.",
+    "input": "osteoporosis",
+    "output": "Osteoporosis is a condition where bones become weak and fragile, making them more likely to break easily from minor injuries like falls. It's often called \"the silent disease\" because many people don't notice any symptoms until their bones break unexpectedly. This happens when our bodies lose too much bone or make new bone slower than old bone can be removed, leading to thinning bones over time.",
+    "level": 1,
+    "source_paper": "12637330",
+    "term_type": "DISEASE"
+  },
+  {
+    "instruction": "Explain the medical term 'cubic' in simple language for a college-educated adult. Keep it brief (2-3 sentences), use everyday language, avoid medical jargon, and be accurate but accessible.",
+    "input": "cubic",
+    "output": "\"Cubic\" refers to something shaped like a cube or having three dimensions equally spaced out. It's often used in chemistry and physics when describing measurements that have length multiplied by width and height, such as volume. Imagine stacking identical boxes end-to-end; each box represents one cubic unit of space.",
+    "level": 1,
+    "source_paper": "12637936",
+    "term_type": "CHEMICAL"
+  },
+  {
+    "instruction": "Explain the medical term 'oher' in simple language for a college-educated adult. Keep it brief (2-3 sentences), use everyday language, avoid medical jargon, and be accurate but accessible.",
+    "input": "oher",
+    "output": "\"Oher\" is just another way of saying \"other.\" It's like when you have different toys - one toy might be your favorite, and the others could be other toys that you play with too. In medicine, we sometimes refer to people as oher if they're not the main focus right now or if they need extra help because they're sick.",
+    "level": 1,
+    "source_paper": "12638124",
+    "term_type": "CHEMICAL"
+  },
+  {
+    "instruction": "Explain the medical term 'shortness of breath' in simple language for a general audience with no medical background. Keep it brief (2-3 sentences), use everyday language, avoid medical jargon, and be accurate but accessible.",
+    "input": "shortness of breath",
+    "output": "Shortness of breath is when you feel like you can't get enough air or your chest feels tight even when you're not exercising. It's often caused by physical activity or stress but can also happen due to illnesses like asthma or lung problems. If you experience this feeling, especially if it lasts long after normal activities, it might be something worth talking to a doctor about.",
+    "level": 3,
+    "source_paper": "12638124",
+    "term_type": "DISEASE"
+  },
+  {
+    "instruction": "Explain the medical term 'intestinal inflammation' in simple language for a general audience with no medical background. Keep it brief (2-3 sentences), use everyday language, avoid medical jargon, and be accurate but accessible.",
+    "input": "intestinal inflammation",
+    "output": "Intestinal inflammation refers to swelling or irritation of the lining inside your intestines. It's like when you have an upset tummy, where the inside of your gut gets red and sore from something not right. This can happen if there's an infection, allergy, or other problem causing it.",
+    "level": 3,
+    "source_paper": "12637349",
+    "term_type": "DISEASE"
+  },
+  {
+    "instruction": "Explain the medical term 'agitation' in simple language for a general audience with no medical background. Keep it brief (2-3 sentences), use everyday language, avoid medical jargon, and be accurate but accessible.",
+    "input": "agitation",
+    "output": "Agitation is when someone feels very restless or anxious, often leading to fidgeting, pacing, or difficulty staying calm. It can happen due to stress, anxiety, or other mental health issues. Think of it like feeling like you need to keep moving or change something all the time - that's agitation!",
+    "level": 3,
+    "source_paper": "12637166",
+    "term_type": "DISEASE"
+  },
+  {
+    "instruction": "Explain the medical term 'ccb' in simple language for a general audience with no medical background. Keep it brief (2-3 sentences), use everyday language, avoid medical jargon, and be accurate but accessible.",
+    "input": "ccb",
+    "output": "CCB stands for Caffeine Chlorpheniramine Maleate. It's an over-the-counter medicine that combines caffeine to help you stay awake longer and chlorpheniramine maleate as an antihistamine to relieve allergy symptoms like sneezing or itching. So, it helps you feel more alert when you need to focus on tasks and also relieves some allergic reactions.",
+    "level": 3,
+    "source_paper": "12638147",
+    "term_type": "CHEMICAL"
+  },
+  {
+    "instruction": "Explain the medical term 'anxiety' in simple language for a college-educated adult. Keep it brief (2-3 sentences), use everyday language, avoid medical jargon, and be accurate but accessible.",
+    "input": "anxiety",
+    "output": "Anxiety is when you feel worried or nervous about something that might happen in the future. It's like when you're scared of heights - even though there's no real danger nearby, your mind still thinks there could be one. Anxiety can make you feel very jittery or uneasy, sometimes so much that it affects how you think, act, or feel physically.",
+    "level": 1,
+    "source_paper": "12637357",
+    "term_type": "DISEASE"
+  },
+  {
+    "instruction": "Explain the medical term 'diabetes mellitus' in simple language for a college-educated adult. Keep it brief (2-3 sentences), use everyday language, avoid medical jargon, and be accurate but accessible.",
+    "input": "diabetes mellitus",
+    "output": "Diabetes is a condition where your body can't make or use insulin properly. Insulin helps your body turn sugar from food into energy. When you have diabetes, either your pancreas doesn't make enough insulin, or your cells don't respond correctly to it. This causes high blood sugar levels over time, which can lead to problems like blurry vision, frequent urination, and weight loss. There are two main types: Type 1, where your immune system destroys insulin-making cells; and Type 2, usually due to lifestyle choices. Managing diabetes involves eating well, being active, taking medicine if needed, and checking blood sugar regularly.",
+    "level": 1,
+    "source_paper": "12637330",
+    "term_type": "DISEASE"
+  },
+  {
+    "instruction": "Explain the medical term 'adma' in simple language for a college-educated adult. Keep it brief (2-3 sentences), use everyday language, avoid medical jargon, and be accurate but accessible.",
+    "input": "adma",
+    "output": "\"Adma\" is an old spelling of \"dema,\" which means pain or discomfort. It's a word used to describe how someone feels when they're not feeling well. If you have adma, it might mean your body hurts or feels sick. This term helps doctors understand what patients are experiencing so they can give better advice on how to feel better.",
+    "level": 1,
+    "source_paper": "12638184",
+    "term_type": "CHEMICAL"
+  },
+  {
+    "instruction": "Explain the medical term 'cardiac arrest' in simple language for a college-educated adult. Keep it brief (2-3 sentences), use everyday language, avoid medical jargon, and be accurate but accessible.",
+    "input": "cardiac arrest",
+    "output": "Cardiac arrest is when your heart suddenly stops working properly, like if you turned off an electrical device by accident. This can happen quickly, making it life-threatening. It's often caused by severe illness or injury to the heart muscle. When this happens, someone needs immediate help right away because without proper care, the person might not survive.",
+    "level": 1,
+    "source_paper": "12637153",
+    "term_type": "DISEASE"
+  },
+  {
+    "instruction": "Explain the medical term 'cholesterol' in simple language for a general audience with no medical background. Keep it brief (2-3 sentences), use everyday language, avoid medical jargon, and be accurate but accessible.",
+    "input": "cholesterol",
+    "output": "Cholesterol is like the building blocks that help your body make hormones and vitamin D, as well as send messages through your bloodstream. However, too much cholesterol can sometimes lead to clogged arteries, which increases the risk of heart disease or stroke. It's important to keep your levels under control to stay healthy.",
+    "level": 3,
+    "source_paper": "12638042",
+    "term_type": "CHEMICAL"
+  },
+  {
+    "instruction": "Explain the medical term 'heart disease' in simple language for a high school student. Keep it brief (2-3 sentences), use everyday language, avoid medical jargon, and be accurate but accessible.",
+    "input": "heart disease",
+    "output": "Heart disease is when your heart doesn't work well, like if you're not getting enough food for your body to run properly. Sometimes, this can cause problems with how fast or strong your heart beats, which might make you feel tired easily, have trouble breathing, or get sick more often. It's important to take care of our hearts so they can keep us healthy!",
+    "level": 2,
+    "source_paper": "12638036",
+    "term_type": "DISEASE"
+  },
+  {
+    "instruction": "Explain the medical term 'hcq' in simple language for a college-educated adult. Keep it brief (2-3 sentences), use everyday language, avoid medical jargon, and be accurate but accessible.",
+    "input": "hcq",
+    "output": "HCQ stands for Hydroxychloroquine. It's an old medicine used to treat malaria that also has been found useful in managing certain autoimmune diseases like lupus and rheumatoid arthritis. It works by reducing inflammation and dampening overactive immune responses in the body.",
+    "level": 1,
+    "source_paper": "12638129",
+    "term_type": "CHEMICAL"
+  },
+  {
+    "instruction": "Explain the medical term 'chd' in simple language for a general audience with no medical background. Keep it brief (2-3 sentences), use everyday language, avoid medical jargon, and be accurate but accessible.",
+    "input": "chd",
+    "output": "CHD stands for \"Coronary Heart Disease.\" It's like when your heart doesn't get enough oxygen-rich blood, kind of like how a car needs fuel to run well. This can happen if something blocks or stops the blood flow to the heart muscle, which can lead to heart attacks over time.",
+    "level": 3,
+    "source_paper": "12638036",
+    "term_type": "DISEASE"
+  },
+  {
+    "instruction": "Explain the medical term 'neuroblastoma' in simple language for a general audience with no medical background. Keep it brief (2-3 sentences), use everyday language, avoid medical jargon, and be accurate but accessible.",
+    "input": "neuroblastoma",
+    "output": "Neuroblastoma is a type of cancer that starts in immature nerve cells called neuroblasts found primarily in the chest area near the spine. It usually appears as a fast-growing mass under the skin or inside the body. When it affects young children, this can be very serious because these tumors often spread quickly to other parts of the body like the bones, liver, and lymph nodes.",
+    "level": 3,
+    "source_paper": "12638165",
+    "term_type": "DISEASE"
+  },
+  {
+    "instruction": "Explain the medical term 'vanillin' in simple language for a general audience with no medical background. Keep it brief (2-3 sentences), use everyday language, avoid medical jargon, and be accurate but accessible.",
+    "input": "vanillin",
+    "output": "Vanillin is a chemical compound that gives vanilla its distinctive flavor. It's like a special ingredient found in vanilla beans or made synthetically to taste just like vanilla. Think of it as a magical smell that comes from food items like ice cream or baked goods when they're cooked, giving them their sweet and creamy texture.",
+    "level": 3,
+    "source_paper": "12638057",
+    "term_type": "CHEMICAL"
+  },
+  {
+    "instruction": "Explain the medical term 'malignant gliomas' in simple language for a college-educated adult. Keep it brief (2-3 sentences), use everyday language, avoid medical jargon, and be accurate but accessible.",
+    "input": "malignant gliomas",
+    "output": "Malignant gliomas are tumors that come from brain cells called glial cells. They grow very quickly and can spread to other parts of the brain or even into the spinal cord. These cancers are dangerous because they can cause serious problems like seizures, loss of movement, or trouble with speech due to their size and location in the brain. Treatment typically involves surgery, radiation therapy, and sometimes chemotherapy.",
+    "level": 1,
+    "source_paper": "12638147",
+    "term_type": "DISEASE"
+  },
+  {
+    "instruction": "Explain the medical term 'gait automaticity' in simple language for a college-educated adult. Keep it brief (2-3 sentences), use everyday language, avoid medical jargon, and be accurate but accessible.",
+    "input": "gait automaticity",
+    "output": "Gait automaticity is when your body's natural movements like walking become so familiar that they happen without you thinking about them consciously. It's like riding a bicycle - once you learn how to do it, you can ride by yourself without having to think about each pedal stroke or brake lever position. This means you don't have to focus on moving as much, allowing more energy to go towards other activities.",
+    "level": 1,
+    "source_paper": "12637899",
+    "term_type": "DISEASE"
+  },
+  {
+    "instruction": "Explain the medical term 'fibrosis' in simple language for a general audience with no medical background. Keep it brief (2-3 sentences), use everyday language, avoid medical jargon, and be accurate but accessible.",
+    "input": "fibrosis",
+    "output": "Fibrosis is when there's an increase in scar tissue around damaged tissues or organs. It happens because your body tries to repair itself by making more cells called fibroblasts, which produce lots of tough, glue-like material called collagen. This extra collagen builds up where the original problem was, creating a hard, rubbery layer that replaces normal soft tissue or organ function. Think of it like building new bricks to fill in old cracks instead of just cleaning them out.",
+    "level": 3,
+    "source_paper": "12638133",
+    "term_type": "DISEASE"
+  },
+  {
+    "instruction": "Explain the medical term 'gastric cancer' in simple language for a general audience with no medical background. Keep it brief (2-3 sentences), use everyday language, avoid medical jargon, and be accurate but accessible.",
+    "input": "gastric cancer",
+    "output": "Gastric cancer is when abnormal cells grow out of control in part of your stomach, forming a tumor that can spread to other parts of the body. It's like having too many weeds growing where they shouldn't be inside your tummy. This condition needs careful treatment by doctors to prevent serious health issues.",
+    "level": 3,
+    "source_paper": "12638127",
+    "term_type": "DISEASE"
+  },
+  {
+    "instruction": "Explain the medical term 'tme' in simple language for a college-educated adult. Keep it brief (2-3 sentences), use everyday language, avoid medical jargon, and be accurate but accessible.",
+    "input": "tme",
+    "output": "TME stands for Transmen, which is short for individuals who were assigned female at birth but identify as male. It's like someone who was born to wear dresses and play with dolls but feels more comfortable wearing pants and playing with trucks now that they know their gender identity doesn't match their birth sex.",
+    "level": 1,
+    "source_paper": "12637360",
+    "term_type": "DISEASE"
+  },
+  {
+    "instruction": "Explain the medical term 'backgroundacute coronary syndrome' in simple language for a college-educated adult. Keep it brief (2-3 sentences), use everyday language, avoid medical jargon, and be accurate but accessible.",
+    "input": "backgroundacute coronary syndrome",
+    "output": "A background acute coronary syndrome is a sudden heart attack that occurs without warning signs or symptoms appearing first. It's like having an unexpected heartache that strikes quickly, requiring immediate attention to prevent serious health issues.",
+    "level": 1,
+    "source_paper": "12638167",
+    "term_type": "DISEASE"
+  },
+  {
+    "instruction": "Explain the medical term 'cancer' in simple language for a high school student. Keep it brief (2-3 sentences), use everyday language, avoid medical jargon, and be accurate but accessible.",
+    "input": "cancer",
+    "output": "Cancer is when cells grow out of control, like weeds that keep growing where they shouldn't. These abnormal cells can spread to other parts of your body. Doctors treat cancer with medicines or by removing the affected area to stop the growth of these dangerous cells.",
+    "level": 2,
+    "source_paper": "12637249",
+    "term_type": "DISEASE"
+  },
+  {
+    "instruction": "Explain the medical term 'glucose' in simple language for a high school student. Keep it brief (2-3 sentences), use everyday language, avoid medical jargon, and be accurate but accessible.",
+    "input": "glucose",
+    "output": "Glucose is like sugar in your body that helps give you energy to move around and do things. It's made from fruits and other foods we eat, which our bodies turn into glucose to keep us going!",
+    "level": 2,
+    "source_paper": "12637200",
+    "term_type": "CHEMICAL"
+  },
+  {
+    "instruction": "Explain the medical term 'hemorrhage' in simple language for a high school student. Keep it brief (2-3 sentences), use everyday language, avoid medical jargon, and be accurate but accessible.",
+    "input": "hemorrhage",
+    "output": "Hemorrhage is when there's bleeding that doesn't stop easily. It can happen inside or outside your body. If you bleed from any part of your body where blood should not normally come out, like from an artery in your arm, it might be hemorrhage. This could be a sign of a bigger problem in your body needing attention by a doctor.",
+    "level": 2,
+    "source_paper": "12638149",
+    "term_type": "DISEASE"
+  },
+  {
+    "instruction": "Explain the medical term 'postoperative disorders' in simple language for a high school student. Keep it brief (2-3 sentences), use everyday language, avoid medical jargon, and be accurate but accessible.",
+    "input": "postoperative disorders",
+    "output": "Postoperative disorders refer to any health issues that might occur after someone has had surgery or other medical procedures done on them. These can include pain, infections, bleeding problems, or changes in how they feel afterwards compared to before the operation. It's important to monitor these symptoms closely because some of them could mean complications that need special attention from doctors.",
+    "level": 2,
+    "source_paper": "12638100",
+    "term_type": "DISEASE"
+  },
+  {
+    "instruction": "Explain the medical term 'fibroinflammatory immune-mediated disease' in simple language for a high school student. Keep it brief (2-3 sentences), use everyday language, avoid medical jargon, and be accurate but accessible.",
+    "input": "fibroinflammatory immune-mediated disease",
+    "output": "Fibroinflammatory immune-mediated diseases are conditions where your body's immune system gets too active against normal tissues, causing inflammation that leads to scarring or thickening of tissue. This can happen with various organs like skin, lungs, joints, or intestines. It's often linked to allergies, asthma, autoimmune disorders, and certain infections. The result is often chronic pain, swelling, and stiffness, affecting how well you function daily.",
+    "level": 2,
+    "source_paper": "12637330",
+    "term_type": "DISEASE"
+  },
+  {
+    "instruction": "Explain the medical term 'fasting blood glucose' in simple language for a college-educated adult. Keep it brief (2-3 sentences), use everyday language, avoid medical jargon, and be accurate but accessible.",
+    "input": "fasting blood glucose",
+    "output": "Fasting blood glucose refers to the amount of sugar in your blood when you haven't eaten anything since dinner the night before or all day on an empty stomach. This test helps doctors check if your body's ability to control blood sugar is working properly, which can affect how well other organs function.",
+    "level": 1,
+    "source_paper": "12638151",
+    "term_type": "DISEASE"
+  },
+  {
+    "instruction": "Explain the medical term 'gastric cancer' in simple language for a high school student. Keep it brief (2-3 sentences), use everyday language, avoid medical jargon, and be accurate but accessible.",
+    "input": "gastric cancer",
+    "output": "Gastric cancer is when cells in your stomach grow out of control, just like how trees might get too big if they don't have room to spread their branches. This can cause problems because your stomach doesn't work well with all these extra cells. It's important to know that early detection is key to fighting this kind of cancer.",
+    "level": 2,
+    "source_paper": "12638127",
+    "term_type": "DISEASE"
+  },
+  {
+    "instruction": "Explain the medical term 'cholesterol' in simple language for a college-educated adult. Keep it brief (2-3 sentences), use everyday language, avoid medical jargon, and be accurate but accessible.",
+    "input": "cholesterol",
+    "output": "Cholesterol is like a waxy substance found in your blood that helps your body make energy and build cells. It's important because it needs to travel through your blood vessels without getting stuck or clogging them up. But if there's too much cholesterol in your blood, it can form plaque on the inside of your arteries, which might lead to heart problems or strokes over time.",
+    "level": 1,
+    "source_paper": "12638151",
+    "term_type": "CHEMICAL"
+  },
+  {
+    "instruction": "Explain the medical term 'pulmonary hypertension' in simple language for a high school student. Keep it brief (2-3 sentences), use everyday language, avoid medical jargon, and be accurate but accessible.",
+    "input": "pulmonary hypertension",
+    "output": "Pulmonary hypertension is when the blood pressure in the lungs gets too high. It's like if your veins had to work extra hard to pump blood through them because they're blocked or narrowed. This can make it harder for oxygen to get into your body from the air you breathe, which is why it's important to treat this condition as soon as possible with medication or other treatments.",
+    "level": 2,
+    "source_paper": "12637261",
+    "term_type": "DISEASE"
+  },
+  {
+    "instruction": "Explain the medical term 'cholesterol' in simple language for a college-educated adult. Keep it brief (2-3 sentences), use everyday language, avoid medical jargon, and be accurate but accessible.",
+    "input": "cholesterol",
+    "output": "Cholesterol is like a special kind of fat that our bodies need to work well. It's found mostly in foods we eat, especially animal products. Our body makes some cholesterol too, which helps build cells and make hormones. But too much can lead to problems like heart disease because it builds up in arteries, blocking blood flow. So while a little bit is good, too much is not healthy.",
+    "level": 1,
+    "source_paper": "12638042",
+    "term_type": "CHEMICAL"
+  },
+  {
+    "instruction": "Explain the medical term 'chronic hepatitis c' in simple language for a general audience with no medical background. Keep it brief (2-3 sentences), use everyday language, avoid medical jargon, and be accurate but accessible.",
+    "input": "chronic hepatitis c",
+    "output": "Chronic hepatitis C is when your liver stays sick from having this virus called hepatitis C over a long time, usually many years. It can make you feel tired all the time and might hurt your stomach or arms sometimes. If not treated properly, it could cause more serious health problems later on.",
+    "level": 3,
+    "source_paper": "12637357",
+    "term_type": "DISEASE"
+  },
+  {
+    "instruction": "Explain the medical term 'thoracic aortic disease' in simple language for a general audience with no medical background. Keep it brief (2-3 sentences), use everyday language, avoid medical jargon, and be accurate but accessible.",
+    "input": "thoracic aortic disease",
+    "output": "Thoracic aortic disease is like when one of the big pipes that carry blood from your heart to your body gets damaged or has problems. It can happen if something breaks inside this pipe, causing pain or trouble breathing. Doctors might treat it by fixing the damage or taking steps to keep the area healthy.",
+    "level": 3,
+    "source_paper": "12638050",
+    "term_type": "DISEASE"
+  },
+  {
+    "instruction": "Explain the medical term 'hypersensitivity' in simple language for a college-educated adult. Keep it brief (2-3 sentences), use everyday language, avoid medical jargon, and be accurate but accessible.",
+    "input": "hypersensitivity",
+    "output": "Hypersensitivity is when your body overreacts to something that shouldn't normally bother you. It's like how some people get red spots on their skin after touching poison ivy; those reactions happen too strongly or often than they should, causing discomfort or illness.",
+    "level": 1,
+    "source_paper": "12638100",
+    "term_type": "DISEASE"
+  },
+  {
+    "instruction": "Explain the medical term 'backgroundacute coronary syndrome' in simple language for a general audience with no medical background. Keep it brief (2-3 sentences), use everyday language, avoid medical jargon, and be accurate but accessible.",
+    "input": "backgroundacute coronary syndrome",
+    "output": "Background acute coronary syndrome is a condition where someone has trouble getting blood to their heart muscle because of blocked arteries, leading to chest pain or discomfort that can feel like squeezing or burning. It's often caused by fatty deposits inside the artery walls narrowing the blood flow. The \"background\" part means this happens when other health issues are already present, not just due to an immediate event.",
+    "level": 3,
+    "source_paper": "12638167",
+    "term_type": "DISEASE"
+  },
+  {
+    "instruction": "Explain the medical term 'inflammatory bowel disease' in simple language for a high school student. Keep it brief (2-3 sentences), use everyday language, avoid medical jargon, and be accurate but accessible.",
+    "input": "inflammatory bowel disease",
+    "output": "Inflammatory bowel disease is when your digestive system gets extra irritated by something going on inside or outside of it. It's like having an allergic reaction to food, but this happens with the whole stomach instead of just one part. Doctors call these problems Crohn's disease or ulcerative colitis, which sound like long names for things you don't want to have. The best way to treat them is usually with medicines that help calm down the upset tummy.",
+    "level": 2,
+    "source_paper": "12638057",
+    "term_type": "DISEASE"
+  },
+  {
+    "instruction": "Explain the medical term 'cardiovascular disease' in simple language for a high school student. Keep it brief (2-3 sentences), use everyday language, avoid medical jargon, and be accurate but accessible.",
+    "input": "cardiovascular disease",
+    "output": "Cardiovascular disease is when your heart or blood vessels get sick. It means your heart doesn't work as well as it should, or your arteries can get blocked or damaged by fatty stuff called plaque. This can make you feel tired, have trouble breathing, or even have a heart attack. Just like how taking care of your body's other systems helps keep them healthy, keeping your heart strong and working well through good habits like eating right and exercising is important to prevent this kind of illness.",
+    "level": 2,
+    "source_paper": "12637153",
+    "term_type": "DISEASE"
+  },
+  {
+    "instruction": "Explain the medical term 'autoimmune pancreatitis' in simple language for a general audience with no medical background. Keep it brief (2-3 sentences), use everyday language, avoid medical jargon, and be accurate but accessible.",
+    "input": "autoimmune pancreatitis",
+    "output": "Autoimmune pancreatitis is a condition where the body's immune system mistakenly attacks its own pancreas. This can cause inflammation, which affects how well the pancreas works to produce digestive enzymes and insulin. As a result, people may experience pain or discomfort in their abdomen, nausea, vomiting, and sometimes weight loss without trying. It's important to note that while it can affect anyone, certain factors like smoking and gallstones might increase your risk of developing this condition.",
+    "level": 3,
+    "source_paper": "12637330",
+    "term_type": "DISEASE"
+  },
+  {
+    "instruction": "Explain the medical term 'atrial fibrillation' in simple language for a general audience with no medical background. Keep it brief (2-3 sentences), use everyday language, avoid medical jargon, and be accurate but accessible.",
+    "input": "atrial fibrillation",
+    "output": "Atrial fibrillation is when the upper chambers of your heart beat very fast and irregularly. It's like if you were trying to dance on two legs - your body can't move smoothly because one leg is jerking instead of swinging naturally. This makes your heart not pump blood as well as it should, which can make you feel tired easily or have trouble breathing sometimes.",
+    "level": 3,
+    "source_paper": "12637866",
+    "term_type": "DISEASE"
+  },
+  {
+    "instruction": "Explain the medical term 'immunoglobulin g4-related disease' in simple language for a college-educated adult. Keep it brief (2-3 sentences), use everyday language, avoid medical jargon, and be accurate but accessible.",
+    "input": "immunoglobulin g4-related disease",
+    "output": "Immunoglobulin G4-related disease is when your body makes too much of a protein called immunoglobulin G4 that doesn't normally occur in large amounts. This extra protein can cause inflammation in different parts of the body, leading to swelling or other health issues like kidney problems. It's usually seen more often in people with certain autoimmune diseases, where their immune system mistakenly attacks healthy tissues.",
+    "level": 1,
+    "source_paper": "12637330",
+    "term_type": "DISEASE"
+  },
+  {
+    "instruction": "Explain the medical term 'ccb' in simple language for a high school student. Keep it brief (2-3 sentences), use everyday language, avoid medical jargon, and be accurate but accessible.",
+    "input": "ccb",
+    "output": "CCB stands for Chronic Kidney Disease. It's when your kidneys don't work as well over time, like how an old tire might lose its air pressure slowly. This can make you feel tired or sick more often than usual because they're not filtering blood properly anymore. If this happens to you, it\u2019s important to see a doctor so they can help fix it by giving you medicine or other treatments that could improve your kidney function.",
+    "level": 2,
+    "source_paper": "12638147",
+    "term_type": "CHEMICAL"
+  },
+  {
+    "instruction": "Explain the medical term 'disease,2' in simple language for a college-educated adult. Keep it brief (2-3 sentences), use everyday language, avoid medical jargon, and be accurate but accessible.",
+    "input": "disease,2",
+    "output": "Disease refers to any abnormal condition that affects the body's structure or function and causes discomfort or harm. It's like when your arm gets a sprain; that's a disease because it disrupts normal bodily functions and needs attention to heal properly. Diseases can affect different parts of the body, from minor issues like an upset stomach to major problems like cancer. They're caused by factors like infections, genetics, or lifestyle choices, and they need doctors' help to figure out what\u2019s wrong and how best to fix it.",
+    "level": 1,
+    "source_paper": "12637353",
+    "term_type": "DISEASE"
+  },
+  {
+    "instruction": "Explain the medical term 'piezo1' in simple language for a college-educated adult. Keep it brief (2-3 sentences), use everyday language, avoid medical jargon, and be accurate but accessible.",
+    "input": "piezo1",
+    "output": "Piezo1 is a protein found in cells that helps them respond to mechanical forces like pressure or tension. Think of it as a special molecule inside your body that acts like an alarm system, telling other parts of the cell when something has happened on its surface. This allows the cell to react quickly to changes around it, just like how you might feel differently if you bump into something than if you sit still.",
+    "level": 1,
+    "source_paper": "12638165",
+    "term_type": "CHEMICAL"
+  },
+  {
+    "instruction": "Explain the medical term 'controle' in simple language for a general audience with no medical background. Keep it brief (2-3 sentences), use everyday language, avoid medical jargon, and be accurate but accessible.",
+    "input": "controle",
+    "output": "Controle is like keeping something under control or managing things so they don't go wrong. For example, when you're cooking, you might controll the temperature to make sure your food cooks evenly; that's keeping things under control!",
+    "level": 3,
+    "source_paper": "12638190",
+    "term_type": "CHEMICAL"
+  },
+  {
+    "instruction": "Explain the medical term 'infections' in simple language for a general audience with no medical background. Keep it brief (2-3 sentences), use everyday language, avoid medical jargon, and be accurate but accessible.",
+    "input": "infections",
+    "output": "Infections are when germs from outside your body enter your body and make you sick. They can cause symptoms like fever, coughing, or diarrhea, depending on where they're coming from inside your body. Just think of infections as little invaders that sneak into your system and try to make you feel not so good!",
+    "level": 3,
+    "source_paper": "12637915",
+    "term_type": "DISEASE"
+  },
+  {
+    "instruction": "Explain the medical term 'gastrointestinal disease' in simple language for a high school student. Keep it brief (2-3 sentences), use everyday language, avoid medical jargon, and be accurate but accessible.",
+    "input": "gastrointestinal disease",
+    "output": "Gastrointestinal disease refers to any illness or condition that affects the stomach and intestines. These organs help process food we eat into energy our body needs while also removing waste. When something goes wrong with these parts, like inflammation or blockages, it can cause discomfort, pain, and other health issues. Conditions like ulcers, constipation, diarrhea, or even more serious ones like cancer of the digestive tract fall under this category.",
+    "level": 2,
+    "source_paper": "12638042",
+    "term_type": "DISEASE"
+  },
+  {
+    "instruction": "Explain the medical term 'cancer' in simple language for a general audience with no medical background. Keep it brief (2-3 sentences), use everyday language, avoid medical jargon, and be accurate but accessible.",
+    "input": "cancer",
+    "output": "Cancer is when abnormal cells grow out of control without being guided by your body's natural signals to stop growing or die. These rogue cells can form lumps or spread to other parts of your body, causing problems like pain, trouble moving, or changes in how you look or feel. Cancer affects different types depending on what part of your body they start in.",
+    "level": 3,
+    "source_paper": "12638124",
+    "term_type": "DISEASE"
+  },
+  {
+    "instruction": "Explain the medical term 'cardioembolism' in simple language for a general audience with no medical background. Keep it brief (2-3 sentences), use everyday language, avoid medical jargon, and be accurate but accessible.",
+    "input": "cardioembolism",
+    "output": "Cardioembolism is when tiny particles of fatty deposits from blood clots travel through your bloodstream to reach your heart or lungs. These particles can block blood flow, causing problems like chest pain or breathing difficulties. It's important to understand this so you know if these symptoms might mean something serious is going on.",
+    "level": 3,
+    "source_paper": "12637866",
+    "term_type": "DISEASE"
+  },
+  {
+    "instruction": "Explain the medical term 'all-other' in simple language for a college-educated adult. Keep it brief (2-3 sentences), use everyday language, avoid medical jargon, and be accurate but accessible.",
+    "input": "all-other",
+    "output": "\"All-other\" is a phrase used in healthcare to indicate that a patient has no specific condition mentioned or diagnosed. It's like saying \"none of the above\" when doctors want to know more about what's not happening with someone's health issue. It helps them understand if there might be other problems affecting their well-being.",
+    "level": 1,
+    "source_paper": "12637995",
+    "term_type": "DISEASE"
+  },
+  {
+    "instruction": "Explain the medical term 'crohn\u2019s disease' in simple language for a general audience with no medical background. Keep it brief (2-3 sentences), use everyday language, avoid medical jargon, and be accurate but accessible.",
+    "input": "crohn\u2019s disease",
+    "output": "Crohn's disease is an inflammatory condition that affects the digestive tract. It causes inflammation in parts of the intestines where they connect to the stomach or where they branch out into small intestine loops called ileum. The inflammation can lead to symptoms like abdominal pain, diarrhea, and weight loss. Unlike ulcerative colitis, which affects only the colon (large intestine) and rectum, Crohn's disease can affect any part of the digestive system from mouth to anus. This makes treatment more challenging because the exact location of the inflammation varies.",
+    "level": 3,
+    "source_paper": "12638049",
+    "term_type": "DISEASE"
+  },
+  {
+    "instruction": "Explain the medical term 'haemolysin' in simple language for a high school student. Keep it brief (2-3 sentences), use everyday language, avoid medical jargon, and be accurate but accessible.",
+    "input": "haemolysin",
+    "output": "Haemolysin is like a special enzyme that helps break down red blood cells, kind of like how enzymes help other substances do things more easily around your body. It's important because sometimes, when our immune system tries to fight off infections or diseases, this enzyme can accidentally destroy healthy red blood cells instead of just bad ones. This can cause problems if lots of healthy cells get destroyed too quickly.",
+    "level": 2,
+    "source_paper": "12638028",
+    "term_type": "CHEMICAL"
+  },
+  {
+    "instruction": "Explain the medical term 'stroke' in simple language for a college-educated adult. Keep it brief (2-3 sentences), use everyday language, avoid medical jargon, and be accurate but accessible.",
+    "input": "stroke",
+    "output": "A stroke is like when suddenly your brain gets an extra load of traffic, causing parts to get stuck or stop working properly. It can happen because there's no longer enough blood flow getting to certain areas inside your head, or if the blood flow becomes blocked by something blocking the way. This stops messages from being sent between different parts of your body and mind quickly, which can lead to temporary or permanent changes in how you think, move, or feel.",
+    "level": 1,
+    "source_paper": "12637856",
+    "term_type": "DISEASE"
+  },
+  {
+    "instruction": "Explain the medical term 'pain' in simple language for a high school student. Keep it brief (2-3 sentences), use everyday language, avoid medical jargon, and be accurate but accessible.",
+    "input": "pain",
+    "output": "Pain is like when your tummy hurts or you have a sore tooth. It's how our body tells us something isn't right inside, kind of like an alarm system that says \"something is bothering me.\" Pain can make it hard to move around or do normal things because it feels uncomfortable or annoying. Sometimes doctors help by giving people medicine that makes their pain go away quickly.",
+    "level": 2,
+    "source_paper": "12638124",
+    "term_type": "DISEASE"
+  },
+  {
+    "instruction": "Explain the medical term 'interstitial lung disease' in simple language for a general audience with no medical background. Keep it brief (2-3 sentences), use everyday language, avoid medical jargon, and be accurate but accessible.",
+    "input": "interstitial lung disease",
+    "output": "Interstitium is like the sponge-like tissue inside your lungs that helps them work well. Lung diseases called interstitial lung diseases happen when this sponge becomes inflamed or scarred. It can make breathing hard because the air sacs inside your lungs get clogged up with fluid or thick mucus instead of staying open to let air through easily. This affects how oxygen moves into your blood from the air you breathe.",
+    "level": 3,
+    "source_paper": "12638133",
+    "term_type": "DISEASE"
+  },
+  {
+    "instruction": "Explain the medical term 'dilated common bile duct' in simple language for a general audience with no medical background. Keep it brief (2-3 sentences), use everyday language, avoid medical jargon, and be accurate but accessible.",
+    "input": "dilated common bile duct",
+    "output": "The dilated common bile duct is like when your gallbladder's drain gets too big and full of extra liquid, making its path wider than usual. This can happen if there's something blocking or causing pressure on this tube that carries bile from your liver to your intestines. It might lead to issues where you feel sick after eating fatty foods or get yellowing eyes and skin.",
+    "level": 3,
+    "source_paper": "12638179",
+    "term_type": "DISEASE"
+  },
+  {
+    "instruction": "Explain the medical term 'piezo1piezo1' in simple language for a general audience with no medical background. Keep it brief (2-3 sentences), use everyday language, avoid medical jargon, and be accurate but accessible.",
+    "input": "piezo1piezo1",
+    "output": "Piezo1 is a special kind of protein that helps cells respond to pressure or mechanical force. It's like how you feel when your arm hits something hard - piezo1 proteins in our body detect these tiny pushes and help us understand if we're bumping into things or not. Think of it as a quick, easy way for our bodies to quickly tell themselves whether they've just been bumped by someone or hit something solid.",
+    "level": 3,
+    "source_paper": "12638165",
+    "term_type": "CHEMICAL"
+  },
+  {
+    "instruction": "Explain the medical term 'taa' in simple language for a college-educated adult. Keep it brief (2-3 sentences), use everyday language, avoid medical jargon, and be accurate but accessible.",
+    "input": "taa",
+    "output": "\"Taa\" is a term used by some athletes to describe an awkward or uncomfortable feeling before exercise, often described as \"tightness\" or \"pins and needles.\" It's important because early signs of discomfort can signal that someone might not be ready physically for intense activity, which could lead to injuries if ignored.",
+    "level": 1,
+    "source_paper": "12638050",
+    "term_type": "DISEASE"
+  },
+  {
+    "instruction": "Explain the medical term 'diphtheria' in simple language for a high school student. Keep it brief (2-3 sentences), use everyday language, avoid medical jargon, and be accurate but accessible.",
+    "input": "diphtheria",
+    "output": "Diphtheria is an infection caused by a bacterium that can make your throat and nose very sore and swollen. It also causes a thick, grayish membrane to form inside your nose or throat, which can block airways and lead to breathing problems if not treated quickly with antibiotics. The name comes from two Greek words meaning \"two poisons\" because this disease was once considered particularly dangerous due to its severity.",
+    "level": 2,
+    "source_paper": "12637915",
+    "term_type": "DISEASE"
+  },
+  {
+    "instruction": "Explain the medical term 'pancreatitis' in simple language for a college-educated adult. Keep it brief (2-3 sentences), use everyday language, avoid medical jargon, and be accurate but accessible.",
+    "input": "pancreatitis",
+    "output": "Pancreatitis is an inflammation of the pancreas, which is a small organ located behind your stomach that helps digest food. It can happen when something irritates or damages the pancreas, causing pain that feels like a sharp burning sensation around the belly button area. The condition can make you feel sick to your stomach and may cause nausea, vomiting, and sometimes yellowing of the skin or eyes.",
+    "level": 1,
+    "source_paper": "12637348",
+    "term_type": "DISEASE"
+  },
+  {
+    "instruction": "Explain the medical term 'hypoxia' in simple language for a college-educated adult. Keep it brief (2-3 sentences), use everyday language, avoid medical jargon, and be accurate but accessible.",
+    "input": "hypoxia",
+    "output": "Hypoxia is when your body doesn't get enough oxygen to work properly. It's like if you were running really fast on an empty playground with no swings or slides - your lungs would have trouble getting air down there quickly enough. The brain especially needs lots of oxygen to function well, so hypoxia can make people feel dizzy, confused, or even lose consciousness if not treated right away.",
+    "level": 1,
+    "source_paper": "12637106",
+    "term_type": "DISEASE"
+  },
+  {
+    "instruction": "Explain the medical term 'thyroid disease' in simple language for a high school student. Keep it brief (2-3 sentences), use everyday language, avoid medical jargon, and be accurate but accessible.",
+    "input": "thyroid disease",
+    "output": "Thyroid disease is when your thyroid gland doesn't work properly. It's like a tiny power plant inside your neck that makes hormones to help control things like heart rate and how your body uses energy. If this gland doesn't make enough or too much of these important chemicals, it can cause health problems like goiter (a big bump on the neck) or hyperthyroidism (where the gland makes too many hormones).",
+    "level": 2,
+    "source_paper": "12637353",
+    "term_type": "DISEASE"
+  },
+  {
+    "instruction": "Explain the medical term 'uric acid' in simple language for a high school student. Keep it brief (2-3 sentences), use everyday language, avoid medical jargon, and be accurate but accessible.",
+    "input": "uric acid",
+    "output": "Uric acid is like a waste product that our bodies make when they break down certain foods and substances. It's usually safe to deal with, but sometimes too much of it can build up in your blood and cause problems, especially if you're overweight or eat lots of red meat. This buildup can lead to painful swelling and inflammation in joints, which is what happens when someone has gout.",
+    "level": 2,
+    "source_paper": "12638151",
+    "term_type": "CHEMICAL"
+  },
+  {
+    "instruction": "Explain the medical term 'urea' in simple language for a general audience with no medical background. Keep it brief (2-3 sentences), use everyday language, avoid medical jargon, and be accurate but accessible.",
+    "input": "urea",
+    "output": "Urea is a waste product made by your body when it breaks down food. It's like a special liquid that helps remove some of the used materials from your tissues. When you urinate, urea goes through your kidneys into the urine, which then leaves your body to help clean things up inside.",
+    "level": 3,
+    "source_paper": "12638151",
+    "term_type": "CHEMICAL"
+  },
+  {
+    "instruction": "Explain the medical term 'prostate cancer backgroundprostate cancer' in simple language for a general audience with no medical background. Keep it brief (2-3 sentences), use everyday language, avoid medical jargon, and be accurate but accessible.",
+    "input": "prostate cancer backgroundprostate cancer",
+    "output": "Prostate cancer is when cells in the prostate gland start growing out of control. The prostate is a small walnut-shaped gland that sits just below the bladder and helps with urine production. It's part of the male reproductive system. When these cells become cancerous, they can spread to other parts of the body, affecting urination or causing other issues. Early detection through regular screenings can help treat this condition effectively.",
+    "level": 3,
+    "source_paper": "12638157",
+    "term_type": "DISEASE"
+  },
+  {
+    "instruction": "Explain the medical term 'seizures' in simple language for a general audience with no medical background. Keep it brief (2-3 sentences), use everyday language, avoid medical jargon, and be accurate but accessible.",
+    "input": "seizures",
+    "output": "Seizures are sudden bursts of abnormal electrical activity in the brain that can cause unusual movements or changes in behavior. They're like when your mind gets a bit confused and messes up how you normally move or think. Seizures are not something to ignore; they can happen suddenly and sometimes last only seconds, but other times longer periods may occur. It's important to understand seizures because knowing what they look like can help doctors diagnose them quickly.",
+    "level": 3,
+    "source_paper": "12637856",
+    "term_type": "DISEASE"
+  },
+  {
+    "instruction": "Explain the medical term '5 , chronic kidney disease' in simple language for a high school student. Keep it brief (2-3 sentences), use everyday language, avoid medical jargon, and be accurate but accessible.",
+    "input": "5 , chronic kidney disease",
+    "output": "Chronic kidney disease is when your kidneys don't work as well over a long time because they slowly lose their ability to filter waste from your blood. It's like having dirty water that can build up if you don't clean it properly. If not treated, it might lead to more serious health problems affecting other organs too.",
+    "level": 2,
+    "source_paper": "12638184",
+    "term_type": "CHEMICAL"
+  },
+  {
+    "instruction": "Explain the medical term 'fever' in simple language for a college-educated adult. Keep it brief (2-3 sentences), use everyday language, avoid medical jargon, and be accurate but accessible.",
+    "input": "fever",
+    "output": "Fever is your body's natural way of fighting off an infection or illness by raising its temperature to make it harder for germs to grow. It feels like you're burning up because your body produces more heat than usual when sick, helping to kill bacteria and viruses. If you have a fever, doctors might check if you have something serious, but most times they'll treat it with rest, fluids, and maybe medicine that lowers your temperature.",
+    "level": 1,
+    "source_paper": "12637982",
+    "term_type": "DISEASE"
+  },
+  {
+    "instruction": "Explain the medical term 'sarcopenia' in simple language for a general audience with no medical background. Keep it brief (2-3 sentences), use everyday language, avoid medical jargon, and be accurate but accessible.",
+    "input": "sarcopenia",
+    "output": "Sarcopenia is when your muscles get weaker as you age, just like how your bones can become less strong over time. It's normal to lose some muscle strength with age, but sarcopenia happens more quickly than usual and makes it harder to do daily activities without getting tired easily. This condition affects many older people and can make them feel weak and limited in their ability to move around or do things they used to enjoy.",
+    "level": 3,
+    "source_paper": "12638100",
+    "term_type": "DISEASE"
+  },
+  {
+    "instruction": "Explain the medical term 'fatigue' in simple language for a general audience with no medical background. Keep it brief (2-3 sentences), use everyday language, avoid medical jargon, and be accurate but accessible.",
+    "input": "fatigue",
+    "output": "Fatigue is feeling very tired or lacking energy even after resting. It's like when you feel so sleepy that just sitting down feels hard. People might experience fatigue due to not getting enough sleep, stress, illness, or certain medications. If someone has persistent fatigue that doesn't go away, they should talk to a doctor about possible causes and treatments.",
+    "level": 3,
+    "source_paper": "12637357",
+    "term_type": "DISEASE"
+  },
+  {
+    "instruction": "Explain the medical term 'hemorrhagic-pontine infarction' in simple language for a general audience with no medical background. Keep it brief (2-3 sentences), use everyday language, avoid medical jargon, and be accurate but accessible.",
+    "input": "hemorrhagic-pontine infarction",
+    "output": "Hemorrhagic-pontine infarction is when there's bleeding into an area of the brain called the pontine region, which can cause damage to that part of the brain and lead to symptoms like weakness or paralysis on one side of the body. It happens because blood flow gets blocked in this area, similar to how a cut off traffic causes cars behind to slow down.",
+    "level": 3,
+    "source_paper": "12638149",
+    "term_type": "CHEMICAL"
+  },
+  {
+    "instruction": "Explain the medical term 'creatinine' in simple language for a college-educated adult. Keep it brief (2-3 sentences), use everyday language, avoid medical jargon, and be accurate but accessible.",
+    "input": "creatinine",
+    "output": "Creatinine is a waste product made by your muscles when they work hard. It's normally removed from your blood by your kidneys. When the kidney function gets worse, creatinine levels can increase because the body isn't filtering out these wastes as well anymore. This measurement helps doctors check how well your kidneys are working.",
+    "level": 1,
+    "source_paper": "12637153",
+    "term_type": "CHEMICAL"
+  },
+  {
+    "instruction": "Explain the medical term 'death' in simple language for a college-educated adult. Keep it brief (2-3 sentences), use everyday language, avoid medical jargon, and be accurate but accessible.",
+    "input": "death",
+    "output": "Death is when your body stops working properly because of something very serious that happened inside or outside your body. It's like if you had a really bad accident or got really sick - so badly that your heart can't beat anymore, your lungs stop breathing, and all your organs shut down completely. This means you don't feel pain anymore, and you go into a deep sleep from which you won't wake up.",
+    "level": 1,
+    "source_paper": "12637353",
+    "term_type": "DISEASE"
+  },
+  {
+    "instruction": "Explain the medical term 'pancreatic ductal adenocarcinoma' in simple language for a high school student. Keep it brief (2-3 sentences), use everyday language, avoid medical jargon, and be accurate but accessible.",
+    "input": "pancreatic ductal adenocarcinoma",
+    "output": "Pancreatic ductal adenocarcinoma is a type of cancer that starts in the cells lining the tubes inside your pancreas. It's like when a normal cell grows out of control into a big tumor. This can make it hard to digest food properly because part of your pancreas stops working. The cancer usually affects older people and can spread quickly if not treated right away.",
+    "level": 2,
+    "source_paper": "12637360",
+    "term_type": "DISEASE"
+  },
+  {
+    "instruction": "Explain the medical term 'metformin-induced lactic acidosis' in simple language for a high school student. Keep it brief (2-3 sentences), use everyday language, avoid medical jargon, and be accurate but accessible.",
+    "input": "metformin-induced lactic acidosis",
+    "output": "Metformin is a medication that doctors sometimes give to people with diabetes to help control their blood sugar levels. Sometimes, when someone takes this medicine, their body can't get rid of certain substances fast enough, which can lead to a condition called lactic acidosis. It's like if your muscles started making too much yucky stuff that doesn't work well in your body, causing trouble. This rare side effect requires immediate attention from healthcare providers because it needs special care right away to prevent serious health problems.",
+    "level": 2,
+    "source_paper": "12637166",
+    "term_type": "DISEASE"
+  },
+  {
+    "instruction": "Explain the medical term 'tumor' in simple language for a college-educated adult. Keep it brief (2-3 sentences), use everyday language, avoid medical jargon, and be accurate but accessible.",
+    "input": "tumor",
+    "output": "A tumor is an abnormal growth of tissue that forms when cells divide out of control. It's like a clump or mass of extra cells growing where they shouldn't be in your body. Tumors can be benign (non-cancerous) or malignant (cancerous). Benign tumors don't spread to other parts of the body, while cancerous ones often do. They're usually detected through imaging tests or by examining suspicious lumps. Treatment depends on whether it's benign or cancerous and what kind of tumor it is.",
+    "level": 1,
+    "source_paper": "12638157",
+    "term_type": "DISEASE"
+  },
+  {
+    "instruction": "Explain the medical term 'pancreatic ductal adenocarcinoma' in simple language for a college-educated adult. Keep it brief (2-3 sentences), use everyday language, avoid medical jargon, and be accurate but accessible.",
+    "input": "pancreatic ductal adenocarcinoma",
+    "output": "Pancreatic ductal adenocarcinoma is when cells that line the pancreatic ducts start to grow out of control, forming a tumor. This type of cancer can spread quickly and make it hard to treat because it often doesn't cause symptoms until late stages. It's one of the most aggressive forms of cancers found in the pancreas.",
+    "level": 1,
+    "source_paper": "12637360",
+    "term_type": "DISEASE"
+  },
+  {
+    "instruction": "Explain the medical term 'hypothyroid disease' in simple language for a general audience with no medical background. Keep it brief (2-3 sentences), use everyday language, avoid medical jargon, and be accurate but accessible.",
+    "input": "hypothyroid disease",
+    "output": "Hypothyroidism is when your thyroid gland doesn't make enough hormones to help your body function properly. It can cause tiredness, weight gain, cold sensitivity, and other symptoms that affect different parts of the body. If left untreated, it can lead to more serious health issues like heart problems or depression.",
+    "level": 3,
+    "source_paper": "12637353",
+    "term_type": "DISEASE"
+  },
+  {
+    "instruction": "Explain the medical term 'thoracic aortic aneurysms' in simple language for a college-educated adult. Keep it brief (2-3 sentences), use everyday language, avoid medical jargon, and be accurate but accessible.",
+    "input": "thoracic aortic aneurysms",
+    "output": "Thoracic aortic aneurysms refer to abnormal bulges or ballooning of the main blood vessel in your chest area\u2014the aorta\u2014that supplies blood to parts of your body including your heart, brain, kidneys, intestines, and lungs. This condition occurs when part of the aorta becomes larger than normal due to weakness in its walls, which can lead to serious health risks if not treated promptly.",
+    "level": 1,
+    "source_paper": "12638050",
+    "term_type": "DISEASE"
+  },
+  {
+    "instruction": "Explain the medical term 'injuries' in simple language for a college-educated adult. Keep it brief (2-3 sentences), use everyday language, avoid medical jargon, and be accurate but accessible.",
+    "input": "injuries",
+    "output": "Injuries are harm or damage to your body that happens when you get hurt from an accident, fall, or any other incident. They can include broken bones, cuts, bruises, sprains, and more serious conditions like head injuries or burns. These injuries happen because of external forces acting on your body, causing physical changes that might need treatment by doctors.",
+    "level": 1,
+    "source_paper": "12638165",
+    "term_type": "DISEASE"
+  },
+  {
+    "instruction": "Explain the medical term 'alcohol' in simple language for a college-educated adult. Keep it brief (2-3 sentences), use everyday language, avoid medical jargon, and be accurate but accessible.",
+    "input": "alcohol",
+    "output": "Alcohol is a substance that can affect people's behavior and health when consumed. It comes from fermented drinks like beer, wine, and liquor. When used moderately by adults, it can help relax or socialize but should not be overused because excessive drinking can lead to problems such as hangovers, memory loss, and addiction.",
+    "level": 1,
+    "source_paper": "12638057",
+    "term_type": "CHEMICAL"
+  },
+  {
+    "instruction": "Explain the medical term 'pulmonary tuberculosis' in simple language for a college-educated adult. Keep it brief (2-3 sentences), use everyday language, avoid medical jargon, and be accurate but accessible.",
+    "input": "pulmonary tuberculosis",
+    "output": "Pulmonary tuberculosis is an infection caused by bacteria that affects your lungs. It's like having a bad cold or flu that doesn't go away and keeps coming back. The good news is that with proper treatment, you can get better just like getting rid of a bad cough.",
+    "level": 1,
+    "source_paper": "12638133",
+    "term_type": "DISEASE"
+  },
+  {
+    "instruction": "Explain the medical term 'metformin' in simple language for a high school student. Keep it brief (2-3 sentences), use everyday language, avoid medical jargon, and be accurate but accessible.",
+    "input": "metformin",
+    "output": "Metformin is a special medicine used to help people with diabetes control their blood sugar levels more easily. It's like a helper that helps your body use food better so you don't get too hungry or have too much energy after eating. Metformin is safe and can make life easier for those managing their diabetes by keeping blood sugar at healthy levels.",
+    "level": 2,
+    "source_paper": "12637166",
+    "term_type": "CHEMICAL"
+  },
+  {
+    "instruction": "Explain the medical term 'acute coronary syndrome' in simple language for a high school student. Keep it brief (2-3 sentences), use everyday language, avoid medical jargon, and be accurate but accessible.",
+    "input": "acute coronary syndrome",
+    "output": "Acute coronary syndrome is when your heart's main blood supply gets blocked suddenly, causing chest pain or discomfort that can feel like squeezing or pressure. It's a serious condition that needs quick treatment to prevent damage to the heart muscle.",
+    "level": 2,
+    "source_paper": "12638000",
+    "term_type": "DISEASE"
+  },
+  {
+    "instruction": "Explain the medical term 'tevar failure' in simple language for a college-educated adult. Keep it brief (2-3 sentences), use everyday language, avoid medical jargon, and be accurate but accessible.",
+    "input": "tevar failure",
+    "output": "Tevar failure refers to when there's an issue with a valve called the tricuspid regurgitation valve, which is located between the right atrium and ventricle of the heart. This can happen if something goes wrong with how this valve opens and closes properly, allowing blood to flow backward instead of moving forward as it should, leading to problems like shortness of breath or swelling in the legs.",
+    "level": 1,
+    "source_paper": "12638050",
+    "term_type": "DISEASE"
+  },
+  {
+    "instruction": "Explain the medical term 'dinamometria' in simple language for a college-educated adult. Keep it brief (2-3 sentences), use everyday language, avoid medical jargon, and be accurate but accessible.",
+    "input": "dinamometria",
+    "output": "Dinamometria is a type of measurement used to assess muscle strength or endurance. Imagine you're trying to lift a heavy book\u2014your arm muscles have to work really hard to hold up that weight. A dinamometer measures how much force your muscles can generate when they contract forcefully against resistance. It's like a special ruler that doctors use to check if someone has strong arms or needs more help with lifting things.",
+    "level": 1,
+    "source_paper": "12638190",
+    "term_type": "DISEASE"
+  },
+  {
+    "instruction": "Explain the medical term 'inflammatory bowel diseases' in simple language for a high school student. Keep it brief (2-3 sentences), use everyday language, avoid medical jargon, and be accurate but accessible.",
+    "input": "inflammatory bowel diseases",
+    "output": "Inflammatory bowel diseases (IBD) are conditions that cause inflammation in parts of your digestive system, like your intestines or colon. It's kind of like when something inside your tummy gets all red and sore from an infection. People with IBD might feel sick, have stomachaches, or even lose their appetite because of these inflamed areas. There are two main types: Crohn\u2019s disease and ulcerative colitis. Both can make life harder to live comfortably, but there are treatments that help manage symptoms so you can stay healthy and active.",
+    "level": 2,
+    "source_paper": "12637349",
+    "term_type": "DISEASE"
+  },
+  {
+    "instruction": "Explain the medical term 'cholangitis' in simple language for a high school student. Keep it brief (2-3 sentences), use everyday language, avoid medical jargon, and be accurate but accessible.",
+    "input": "cholangitis",
+    "output": "Cholangitis is an infection of the bile ducts, which carry digestive fluids from your liver to your small intestine. It can happen when these ducts become blocked or infected by bacteria, leading to inflammation and potentially causing serious health issues if not treated promptly.",
+    "level": 2,
+    "source_paper": "12638179",
+    "term_type": "DISEASE"
+  },
+  {
+    "instruction": "Explain the medical term 'tgs' in simple language for a college-educated adult. Keep it brief (2-3 sentences), use everyday language, avoid medical jargon, and be accurate but accessible.",
+    "input": "tgs",
+    "output": "TGS stands for \"Total Gallbladder Surgery,\" which is when your doctor removes your gallbladder through an abdominal incision. It's like cutting out the part of your body that stores bile to help digest food, just like how you might cut off one piece of a puzzle if you don't need all the pieces anymore.",
+    "level": 1,
+    "source_paper": "12638151",
+    "term_type": "CHEMICAL"
+  },
+  {
+    "instruction": "Explain the medical term 'equivalent2,51867172other' in simple language for a high school student. Keep it brief (2-3 sentences), use everyday language, avoid medical jargon, and be accurate but accessible.",
+    "input": "equivalent2,51867172other",
+    "output": "Equivalent 2,518,671,720 other refers to another person or thing that has the same meaning or value as something else you're talking about. It's like saying \"the same\" when describing two things. For example, if you have two oranges and someone asks what they mean by \"two other,\" they might be asking about another pair of oranges with the same number.",
+    "level": 2,
+    "source_paper": "12637995",
+    "term_type": "CHEMICAL"
+  },
+  {
+    "instruction": "Explain the medical term '-arginine' in simple language for a college-educated adult. Keep it brief (2-3 sentences), use everyday language, avoid medical jargon, and be accurate but accessible.",
+    "input": "-arginine",
+    "output": "'-Arginine' is a type of amino acid that's important for your body to make proteins. It helps with blood pressure control and can boost energy levels when you're tired or sick. Just like how you need different flavors of ice cream to satisfy your sweet tooth, your body needs various types of amino acids to function properly. Arginine is one of those essential ingredients!",
+    "level": 1,
+    "source_paper": "12638184",
+    "term_type": "CHEMICAL"
+  },
+  {
+    "instruction": "Explain the medical term 'ibd disease' in simple language for a high school student. Keep it brief (2-3 sentences), use everyday language, avoid medical jargon, and be accurate but accessible.",
+    "input": "ibd disease",
+    "output": "Ibd stands for inflammatory bowel diseases, which is a group of conditions that cause inflammation in your intestines. These include Crohn's disease and ulcerative colitis. The main symptoms are belly pain or cramps, changes in poop like being loose all the time, feeling tired, and sometimes blood in the stool. It can make you feel sick to your stomach and may affect how well you eat or sleep. Treatment helps manage these symptoms by giving special medicines that calm down the tummy.",
+    "level": 2,
+    "source_paper": "12638057",
+    "term_type": "DISEASE"
+  },
+  {
+    "instruction": "Explain the medical term 'neoplasms' in simple language for a college-educated adult. Keep it brief (2-3 sentences), use everyday language, avoid medical jargon, and be accurate but accessible.",
+    "input": "neoplasms",
+    "output": "Neoplasms refer to abnormal growths or tumors that develop within tissues of the body. These can occur as benign lumps that don't spread, like a mole on your skin, or malignant tumors that have the potential to invade nearby tissue or spread to other parts of the body, such as cancerous growths.",
+    "level": 1,
+    "source_paper": "12638147",
+    "term_type": "DISEASE"
+  },
+  {
+    "instruction": "Explain the medical term 'summaryobesity' in simple language for a college-educated adult. Keep it brief (2-3 sentences), use everyday language, avoid medical jargon, and be accurate but accessible.",
+    "input": "summaryobesity",
+    "output": "Summary obesity is when someone has lost significant weight through dieting or exercise without following up with healthy habits to keep off extra pounds. It's like if you lose weight quickly on a crash diet and then go back to eating junk food again; eventually, your body might start storing more fat than before. This can lead to a higher chance of getting health issues compared to someone who maintained their new weight by keeping active and eating right.",
+    "level": 1,
+    "source_paper": "12637249",
+    "term_type": "DISEASE"
+  },
+  {
+    "instruction": "Explain the medical term 'aspartate' in simple language for a high school student. Keep it brief (2-3 sentences), use everyday language, avoid medical jargon, and be accurate but accessible.",
+    "input": "aspartate",
+    "output": "Aspartate is an important building block of proteins called amino acids. It's like a key that helps cells put together their own parts to make new things needed by the body. In simple words, it's a small part that makes up more complex molecules our bodies need!",
+    "level": 2,
+    "source_paper": "12638151",
+    "term_type": "CHEMICAL"
+  },
+  {
+    "instruction": "Explain the medical term 'urea' in simple language for a high school student. Keep it brief (2-3 sentences), use everyday language, avoid medical jargon, and be accurate but accessible.",
+    "input": "urea",
+    "output": "Urea is a waste product your body makes when it breaks down food and processes waste. It's like making poop - your body converts some of what you eat into something else that needs to go out of your body. Urea goes from your kidneys through urine and helps flush out these leftover materials so they don't build up inside your body.",
+    "level": 2,
+    "source_paper": "12637153",
+    "term_type": "CHEMICAL"
+  },
+  {
+    "instruction": "Explain the medical term 'metabolic syndrome' in simple language for a college-educated adult. Keep it brief (2-3 sentences), use everyday language, avoid medical jargon, and be accurate but accessible.",
+    "input": "metabolic syndrome",
+    "output": "Metabolic syndrome is a group of health issues that can raise your risk of heart disease, diabetes, or stroke. It's like having several \"red flags\" in one area: high blood pressure, extra weight around the middle, too much fat on the waist, trouble digesting sugar, and some other signs. If these things happen together, doctors say you have metabolic syndrome, which needs to be watched because it can lead to bigger problems later.",
+    "level": 1,
+    "source_paper": "12638151",
+    "term_type": "DISEASE"
+  },
+  {
+    "instruction": "Explain the medical term 'dimethylarginine' in simple language for a college-educated adult. Keep it brief (2-3 sentences), use everyday language, avoid medical jargon, and be accurate but accessible.",
+    "input": "dimethylarginine",
+    "output": "Dimethylarginine is a chemical that helps make blood vessels relaxed, which can help improve how well your heart works. It's like when you squeeze a balloon; if it's too tight, it won't let air out easily. In people with certain conditions, this substance might not work as well to relax their blood vessels as they should, which could affect how their hearts function.",
+    "level": 1,
+    "source_paper": "12638184",
+    "term_type": "CHEMICAL"
+  },
+  {
+    "instruction": "Explain the medical term 'htg' in simple language for a general audience with no medical background. Keep it brief (2-3 sentences), use everyday language, avoid medical jargon, and be accurate but accessible.",
+    "input": "htg",
+    "output": "HTG is an acronym that stands for \"high temperature\" or \"heat tolerance.\" It refers to how well your body can handle getting warm and what effects high temperatures have on you, such as sweating more to cool down. This concept helps doctors understand how heat affects people differently based on their health status.",
+    "level": 3,
+    "source_paper": "12637348",
+    "term_type": "DISEASE"
+  },
+  {
+    "instruction": "Explain the medical term 'infections' in simple language for a general audience with no medical background. Keep it brief (2-3 sentences), use everyday language, avoid medical jargon, and be accurate but accessible.",
+    "input": "infections",
+    "output": "Infections are when germs like bacteria or viruses invade your body through cuts, coughing, sneezing, or other ways. They can make you sick by making your body feel achy, feverish, or even cause more serious problems if not treated properly.",
+    "level": 3,
+    "source_paper": "12637249",
+    "term_type": "DISEASE"
+  },
+  {
+    "instruction": "Explain the medical term 'inflammation' in simple language for a high school student. Keep it brief (2-3 sentences), use everyday language, avoid medical jargon, and be accurate but accessible.",
+    "input": "inflammation",
+    "output": "Inflammation is like when your body gets a bit red and sore after getting a cut or an ouchie. It's how our bodies naturally heal themselves by sending special cells to fight off any invaders that might have caused the hurt. Think of it as nature's way of saying \"Watch out! I'm going to help you get better!\"",
+    "level": 2,
+    "source_paper": "12637856",
+    "term_type": "DISEASE"
+  },
+  {
+    "instruction": "Explain the medical term 'cad' in simple language for a general audience with no medical background. Keep it brief (2-3 sentences), use everyday language, avoid medical jargon, and be accurate but accessible.",
+    "input": "cad",
+    "output": "Cad is short for \"cancer.\" It's when cells grow out of control in your body, like weeds growing wild instead of being trimmed. These cancers can affect any part of your body, including organs, bones, or even your skin. When we talk about cancer, we're usually talking about something serious that needs treatment to stop those harmful cells from spreading.",
+    "level": 3,
+    "source_paper": "12638000",
+    "term_type": "DISEASE"
+  },
+  {
+    "instruction": "Explain the medical term 'glucose' in simple language for a general audience with no medical background. Keep it brief (2-3 sentences), use everyday language, avoid medical jargon, and be accurate but accessible.",
+    "input": "glucose",
+    "output": "Glucose is like sugar that your body needs to function properly. It's what gives energy to your brain and muscles so you can move around and think clearly. Think of glucose as the fuel for all your cells in your body!",
+    "level": 3,
+    "source_paper": "12637200",
+    "term_type": "CHEMICAL"
+  },
+  {
+    "instruction": "Explain the medical term 'disability' in simple language for a general audience with no medical background. Keep it brief (2-3 sentences), use everyday language, avoid medical jargon, and be accurate but accessible.",
+    "input": "disability",
+    "output": "Disability refers to limitations in physical or mental functions that affect an individual's ability to perform daily tasks, interact with others, or engage in activities they previously enjoyed. It can result from various factors including injury, illness, aging, or developmental conditions. People with disabilities face challenges adapting to their environment and accessing necessary services and accommodations.",
+    "level": 3,
+    "source_paper": "12638049",
+    "term_type": "DISEASE"
+  },
+  {
+    "instruction": "Explain the medical term 'atherosclerotic' in simple language for a college-educated adult. Keep it brief (2-3 sentences), use everyday language, avoid medical jargon, and be accurate but accessible.",
+    "input": "atherosclerotic",
+    "output": "Atherosclerosis is when plaque builds up inside your arteries, making them narrow and stiff like a clogged pipe. This buildup can lead to reduced blood flow and higher risk of heart attack or stroke if left untreated.",
+    "level": 1,
+    "source_paper": "12638036",
+    "term_type": "DISEASE"
+  },
+  {
+    "instruction": "Explain the medical term 'tme' in simple language for a general audience with no medical background. Keep it brief (2-3 sentences), use everyday language, avoid medical jargon, and be accurate but accessible.",
+    "input": "tme",
+    "output": "TME stands for \"thyroidectomy,\" which is a surgical procedure used to remove part or all of your thyroid gland. Think of it like cutting out an extra piece from a puzzle that makes up your body's thermostat system - this helps treat conditions where the thyroid doesn't work properly.",
+    "level": 3,
+    "source_paper": "12637360",
+    "term_type": "DISEASE"
+  },
+  {
+    "instruction": "Explain the medical term 'fever' in simple language for a high school student. Keep it brief (2-3 sentences), use everyday language, avoid medical jargon, and be accurate but accessible.",
+    "input": "fever",
+    "output": "Fever is when your body's temperature goes up higher than usual. It can happen because of infections or other illnesses that make you sick. When this happens, your body tries to fight off the illness by making more heat, which we call fever. It's like your body is telling everyone \"I'm feeling cold! \" so they don't bother me anymore.",
+    "level": 2,
+    "source_paper": "12638179",
+    "term_type": "DISEASE"
+  },
+  {
+    "instruction": "Explain the medical term 'cord injury' in simple language for a high school student. Keep it brief (2-3 sentences), use everyday language, avoid medical jargon, and be accurate but accessible.",
+    "input": "cord injury",
+    "output": "Cord injury is when something damages the cord, which is like a long string of nerves that carry messages from your brain to all parts of your body. It can happen if you get a sharp object stuck in or near this cord, causing pain and possibly making movement hard or impossible.",
+    "level": 2,
+    "source_paper": "12638165",
+    "term_type": "DISEASE"
+  },
+  {
+    "instruction": "Explain the medical term '1,466,680' in simple language for a general audience with no medical background. Keep it brief (2-3 sentences), use everyday language, avoid medical jargon, and be accurate but accessible.",
+    "input": "1,466,680",
+    "output": "The number 1,466,680 represents how many people might have been infected by a disease during a particular outbreak or epidemic event. It's like counting all the people who got sick from something bad happening at once, kind of like when lots of your friends get sick at school on one day!",
+    "level": 3,
+    "source_paper": "12638157",
+    "term_type": "CHEMICAL"
+  }
+]
