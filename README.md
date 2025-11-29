@@ -42,9 +42,3 @@ For generating definitions, I fine-tuned the Qwen 2.5-1.5-Instruct model. This s
 
 ---
 
-## Installation & Setup
-
-Follow these steps to run the application locally.
-
-### Prerequisites
-* Python 3.12
